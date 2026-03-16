@@ -13,14 +13,14 @@ Actúa como puente entre clientes MCP stdio (como Claude Code) y el endpoint MCP
 ## Instalación
 
 ```bash
-git clone git@github.com:BlackCoronel/bc-mcp-proxy-daemon.git
-cd bc-mcp-proxy-daemon
-pip install .
+pip install bc-mcp-proxy-daemon
 ```
 
-Para desarrollo:
+Desde el código fuente:
 
 ```bash
+git clone git@github.com:BlackCoronel/bc-mcp-proxy-daemon.git
+cd bc-mcp-proxy-daemon
 pip install -e .
 ```
 
@@ -123,4 +123,4 @@ Claude Code (stdio) ←→ bc-mcp-proxy (stdio server) ←→ Business Central (
 
 ## Licencia
 
-Uso interno.
+MIT

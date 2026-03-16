@@ -3,15 +3,39 @@ requires = ["setuptools>=68.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "bc-mcp-proxy"
+name = "bc-mcp-proxy-daemon"
 version = "0.2.0"
-description = "Business Central MCP proxy fork with client credentials (daemon) auth"
+description = "MCP proxy for Microsoft Dynamics 365 Business Central with OAuth2 client credentials (daemon) authentication"
+readme = "README.md"
+license = "MIT"
 requires-python = ">=3.11"
+authors = [
+    {name = "BlackCoronel"},
+]
+keywords = ["mcp", "business-central", "oauth2", "proxy", "dynamics-365"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries",
+]
 dependencies = [
     "msal>=1.28.0",
     "httpx>=0.27",
     "mcp>=1.0",
 ]
+
+[project.urls]
+Homepage = "https://github.com/BlackCoronel/bc-mcp-proxy-daemon"
+Repository = "https://github.com/BlackCoronel/bc-mcp-proxy-daemon"
+Issues = "https://github.com/BlackCoronel/bc-mcp-proxy-daemon/issues"
+
+[project.scripts]
+bc-mcp-proxy = "bc_mcp_proxy.__main__:main"
 
 [tool.setuptools.packages.find]
 include = ["bc_mcp_proxy*"]
