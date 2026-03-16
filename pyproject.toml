@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bc-mcp-proxy"
+version = "0.2.0"
+description = "Business Central MCP proxy fork with client credentials (daemon) auth"
+requires-python = ">=3.11"
+dependencies = [
+    "msal>=1.28.0",
+    "httpx>=0.27",
+    "mcp>=1.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["bc_mcp_proxy*"]
